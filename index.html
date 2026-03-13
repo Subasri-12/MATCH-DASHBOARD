@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPL Live Scoreboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+<h1>🏏 IPL Live Match Dashboard</h1>
+<p>Live Scores • Player Stats • Predictions</p>
+</header>
+
+<div class="filters">
+
+<select>
+<option>Season 2025</option>
+<option>Season 2024</option>
+<option>Season 2023</option>
+</select>
+
+<select>
+<option>CSK vs MI</option>
+<option>RCB vs KKR</option>
+<option>RR vs GT</option>
+</select>
+
+<select>
+<option>Live</option>
+<option>Upcoming</option>
+<option>Completed</option>
+</select>
+
+<select>
+<option>Chennai</option>
+<option>Mumbai</option>
+<option>Delhi</option>
+</select>
+
+</div>
+
+<div class="container">
+
+<div class="team-card">
+
+<img src="c:\Users\Subasri S\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\1561B6D1F2B9383C90D0030325249744039DF5F8\transfers\2026-11\WhatsApp Image 2026-03-13 at 3.35.14 PM.jpeg">
+
+<h2>CSK</h2>
+
+</div>
+
+<div class="score-card">
+
+<h1 id="score">170 / 4</h1>
+
+<p>Overs : <span id="overs">18.3</span></p>
+
+<p>Run Rate : <span id="rr">9.2</span></p>
+
+<p>Required RR : <span id="reqrr">8.1</span></p>
+
+</div>
+
+<div class="team-card">
+
+<img src="https://upload.wikimedia.org/wikipedia/en/c/cd/Mumbai_Indians_Logo.svg">
+
+<h2>MI</h2>
+
+</div>
+
+</div>
+
+<div class="dashboard">
+
+<div class="card">
+
+<h3>🏏 Batsman Stats</h3>
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Runs</th>
+<th>Balls</th>
+<th>SR</th>
+</tr>
+
+<tr>
+<td>Dhoni</td>
+<td>45</td>
+<td>25</td>
+<td>180</td>
+</tr>
+
+<tr>
+<td>Jadeja</td>
+<td>30</td>
+<td>20</td>
+<td>150</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h3>🎯 Bowler Stats</h3>
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Overs</th>
+<th>Runs</th>
+<th>Wkts</th>
+</tr>
+
+<tr>
+<td>Bumrah</td>
+<td>4</td>
+<td>32</td>
+<td>2</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h3>⚡ Last 6 Balls</h3>
+
+<div id="balls"></div>
+
+</div>
+
+<div class="card">
+
+<h3>📊 Win Prediction</h3>
+
+<div class="bar">
+
+<div id="prob"></div>
+
+</div>
+
+<p id="prediction">CSK 65% chance to win</p>
+
+</div>
+
+<div class="card">
+
+<h3>⭐ Player Performance</h3>
+
+<select>
+
+<option>Dhoni</option>
+<option>Rohit Sharma</option>
+<option>Virat Kohli</option>
+
+</select>
+
+<p>Runs : 45</p>
+<p>Strike Rate : 180</p>
+
+</div>
+
+<div class="card">
+
+<h3>📅 Match Highlights</h3>
+
+<ul>
+
+<li>Powerplay Score : 55/1</li>
+
+<li>Fastest 50 : 24 balls</li>
+
+<li>Best Bowler : Bumrah 2/32</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>IPL Live Analytics Dashboard</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
